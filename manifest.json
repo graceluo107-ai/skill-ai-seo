@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "generated": "2026-12-03",
+  "repository": "graceluo107-ai/skill-ai-seo",
+  "skills": [
+    {
+      "folder": "ai-seo",
+      "name": "ai-seo",
+      "description": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' 'optimize for Claude/Gemini,' 'llms.txt,' 'llms-full.txt,' 'OKF,' 'Open Knowledge Format,' 'knowledge bundle,' 'agent-readable site,' 'agent readiness,' 'is my site agent-ready,' 'WebMCP,' 'do listicles still work for AI,' 'ChatGPT stopped citing comparison pages,' 'how do LLMs see our brand,' 'LinkedIn for AEO,' or 'AI citation format shift.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema.",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "bytes": 20713,
+          "sha256": "3824a16a8a8179ac69d40df5148560ad57421b05433b2c78fd191c7ea0a013b6"
+        },
+        {
+          "path": "references/agent-defaults.md",
+          "bytes": 9344,
+          "sha256": "4f009f323b381553961914bf7d67755ee3c178dd10f1570f61fe306cd0054b21"
+        },
+        {
+          "path": "references/agent-readiness.md",
+          "bytes": 17492,
+          "sha256": "b9021a2a6b92757a30bc8d8a850c96358dd3010b763e3c3598f1f4757c7eab29"
+        },
+        {
+          "path": "references/ai-attribution.md",
+          "bytes": 4302,
+          "sha256": "accaf004e50fd92d16e5e1b57ce0aa5f5c0f88d1ba7bb2ce6939de29fe3e1728"
+        },
+        {
+          "path": "references/answer-accuracy.md",
+          "bytes": 5705,
+          "sha256": "9c9115a720c6891fc7e0122d465ed38643170b026fa461de5971feb642f0da57"
+        },
+        {
+          "path": "references/citations-vs-recommendations.md",
+          "bytes": 12839,
+          "sha256": "90adc950592b24d8ebd46460ef7ada6a2c4df0f4e4752903c93341cbe182b919"
+        },
+        {
+          "path": "references/content-patterns.md",
+          "bytes": 12949,
+          "sha256": "2aa584f93587c322f08697f2eedcb6b48fd79bccb75d1f0ae2072dfcc8c7c684"
+        },
+        {
+          "path": "references/content-types.md",
+          "bytes": 3558,
+          "sha256": "2323104990cb3057f3ce135c2b7bac71e5369992d5aeb24cec009c8f6d841d0b"
+        },
+        {
+          "path": "references/format-volatility.md",
+          "bytes": 7269,
+          "sha256": "235858ee4d820dd0b89d3c7ffc65f4f59c7904f63feef7d2fff78cc6818caddf"
+        },
+        {
+          "path": "references/linkedin-ai-citations.md",
+          "bytes": 8747,
+          "sha256": "2bd191703b543fc5f3ae36f5e367ed6d5504ad38e7446797cd3c5fe23ababd4b"
+        },
+        {
+          "path": "references/multilingual-and-commerce.md",
+          "bytes": 4880,
+          "sha256": "5d65db4b85c9c257f4d052a9b3b65bb2f72af140076e2b2dc4cf7dd34d111057"
+        },
+        {
+          "path": "references/okf.md",
+          "bytes": 5952,
+          "sha256": "4abcab5b8ee90b63c5d09c98387a8ec3cdb8f5df33e75d3b4b91eb817283bfd8"
+        },
+        {
+          "path": "references/platform-ranking-factors.md",
+          "bytes": 16734,
+          "sha256": "a289cacc5fe20698a3d4ad52a69e90a8bd2d67e711e1061ed342e9576a5c8ce6"
+        },
+        {
+          "path": "references/positioning-and-consensus.md",
+          "bytes": 7283,
+          "sha256": "b7618247e57a4560c3785155c34de77adc232784b7dd91b2c44a77a73617b9b4"
+        },
+        {
+          "path": "references/prompt-portfolio.md",
+          "bytes": 7712,
+          "sha256": "8891f4e747d4eb17a4a2f1d075a081d4261a6084eaa1e9fdb862ed09ebb505c0"
+        },
+        {
+          "path": "references/youtube-ai-citations.md",
+          "bytes": 4478,
+          "sha256": "eee24cd9f377db5f59933c775a740f5ff7ece9f238b051157ba72531d9507a99"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 36946,
+          "sha256": "8e5532f13d069dc113316d3b18e26d98adc7e20a69b57b94d20d7e2a2f90c220"
+        },
+        {
+          "path": "UPSTREAM-LICENSE.txt",
+          "bytes": 1069,
+          "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+        }
+      ],
+      "licenses": [
+        "UPSTREAM-LICENSE.txt"
+      ]
+    }
+  ]
+}
